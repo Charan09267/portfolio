@@ -4,8 +4,8 @@ export const profile = {
   intro:
     "I build reliable, scalable applications using modern technologies and thoughtful engineering practices.",
   email: "charanimmati5@gmail.com",
-  github: "https://github.com/",
-  linkedin: "https://www.linkedin.com/",
+  github: "https://github.com/Charan09267",
+  linkedin: "https://www.linkedin.com/in/charan-immati-8a69b5372/",
   // Add your exact profile URLs and place your photo at /images/profile.jpg.
 };
 
