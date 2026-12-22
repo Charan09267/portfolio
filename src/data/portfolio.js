@@ -48,7 +48,7 @@ export const projects = [
     description:
       "A microservices-based platform for coding contests and AI-powered mock interviews. It evaluates contest submissions asynchronously and generates adaptive interview questions based on candidate responses.",
     stack: ["Java", "Spring Boot", "Spring Cloud", "Kafka", "Spring AI", "Redis", "MySQL", "Docker"],
-    github: "https://github.com/",
+    github: "https://github.com/Charan09267/PrepArena",
     visual: "preparena",
     highlights: [
       "Contest, Attempt, Evaluation, and Mock Interview services",
@@ -63,7 +63,8 @@ export const projects = [
     description:
       "A platform supporting Admin, Teacher, and Student workflows, with lecture recording management and targeted announcements. Media files are stored in AWS S3, while metadata and delivery workflows use dedicated data services.",
     stack: ["React", "Redux", "Spring Boot", "MySQL", "MongoDB", "RabbitMQ", "AWS S3", "JWT"],
-    github: "https://github.com/",
+    github: "https://github.com/Charan09267/College-Management",
+    liveDemo: "https://college-management-jade-three.vercel.app/login",
     visual: "lecture",
     highlights: [
       "Role-based workflows secured with JWT and Spring Security",
@@ -78,7 +79,7 @@ export const projects = [
     description:
       "A backend application for wallet operations, payments, transaction history, and scheduled transfers, designed with a focus on transaction consistency and reliable API behavior.",
     stack: ["Java", "Spring Boot", "MySQL", "OAuth2", "Actuator", "Prometheus", "Grafana"],
-    github: "https://github.com/",
+    github: "https://github.com/Charan09267/SmartWallet",
     visual: "wallet",
     highlights: [
       "10+ REST APIs for wallet and payment operations",

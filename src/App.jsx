@@ -95,7 +95,10 @@ function App() {
                   <p className="project-description">{project.description}</p>
                   <ul className="project-highlights">{project.highlights.map((item) => <li key={item}>{item}</li>)}</ul>
                   <div className="tech-list">{project.stack.map((tech) => <span key={tech}>{tech}</span>)}</div>
-                  <a className="project-link" href={project.github} target="_blank" rel="noreferrer">GitHub repository <ExternalLink size={15} /></a>
+                  <div className="project-links">
+                    <a className="project-link" href={project.github} target="_blank" rel="noreferrer">GitHub repository <ExternalLink size={15} /></a>
+                    {project.liveDemo && <a className="project-link" href={project.liveDemo} target="_blank" rel="noreferrer">Live demo <ExternalLink size={15} /></a>}
+                  </div>
                 </div>
                 <ProjectVisual type={project.visual} number={project.number} />
               </article>
