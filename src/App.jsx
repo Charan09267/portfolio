@@ -10,13 +10,11 @@ function ProjectVisual({ type, number }) {
     <div className={`project-visual ${type}`} aria-label={`${type} project preview placeholder`}>
       <div className="visual-top"><span>{number} / PROJECT</span><span className="visual-dot" /></div>
       {type === "preparena" && (
-        <div className="visual-dashboard">
-          <div className="visual-sidebar"><i /><i /><i /><i /></div>
-          <div className="visual-main"><div className="visual-line short" /><div className="visual-line" /><div className="visual-cards"><i /><i /><i /></div><div className="visual-chart"><b /><b /><b /><b /><b /><b /><b /></div></div>
-        </div>
-      )}
+        <div className="interview-scene"><div className="interview-window"><div className="interview-window-top"><i /><i /><i /><span>PREPARENA · MOCK INTERVIEW</span></div><div className="interview-call"><div className="interview-person interviewer"><i /><span /></div><div className="interview-person candidate"><i /><span /></div><div className="interview-call-label">BEHAVIORAL ROUND <b>12:48</b></div></div><div className="interview-controls"><i /><i /><i /><b>END</b></div></div><div className="interview-note"><span>QUESTION 04</span><strong>Tell me about a<br />challenge you solved.</strong><i /><i /></div></div>
+      )
+    }
       {type === "lecture" && (
-        <div className="visual-window"><div className="visual-line short" /><div className="visual-line" /><div className="visual-tiles"><i /><i /><i /><i /></div></div>
+        <div className="lecture-scene"><div className="lecture-screen"><div className="lecture-screen-top"><span>LIVE LECTURE</span><i /></div><div className="lecture-slide"><span>INTRODUCTION TO</span><strong>DATA<br />STRUCTURES</strong><div className="lecture-slide-lines"><i /><i /><i /></div></div><div className="lecture-controls"><i /><i /><b /></div></div><div className="lecture-student student-one"><i /><span /></div><div className="lecture-student student-two"><i /><span /></div><div className="lecture-rec-badge"><i /> RECORDING</div></div>
       )}
       {type === "wallet" && (
         <div className="wallet-card"><span>AVAILABLE BALANCE</span><strong>â‚¹ 24,850.00</strong><div className="wallet-bars"><i /><i /><i /><i /><i /></div></div>
